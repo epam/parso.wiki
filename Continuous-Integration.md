@@ -1,5 +1,14 @@
 # Continuous Integration
-This process is established with a help of [Github Actions](https://github.com/features/actions).
+
+## Table of Contents
+* [Overview](#overview)
+* [Release activities](#release-activities)
+  * [Release preparation](#release-preparation)
+  * [Release process](#release-process)
+  * [Post-release activities](#post-release-activities)
+
+## Overview
+Continuous Integration (CI) is established with a help of [Github Actions](https://github.com/features/actions).
 
 Currently, it is represented by the following workflows:
 * Parso CI - [source code][parso-ci-source-code] / [execution][parso-ci-execution]
