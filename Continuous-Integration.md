@@ -46,8 +46,10 @@ for further references you should do the following actions after the `Release pr
 
 ### Post-release activities
 Before merging any pull request with new functionality or bug fixes you should do the following actions after the `Release process` stage is completed:
-1. Increment version according to [Semantic Versioning](https://semver.org/) and adjust build script (`pom.xml`) with incremented version adding `-SNAPSHOT` postfix to it
-2. Commit changes and push
+1. Increment version according to [Semantic Versioning](https://semver.org/) and adjust build script (`pom.xml`) with incremented version adding `-SNAPSHOT` postfix to it;
+2. Commit changes and push.
+
+Artifacts with a non-final version (with `-SNAPSHOT` prefix) are published to the snapshot repository on each commit to the `master` branch - `https://oss.sonatype.org/content/repositories/snapshots`.
 
 [parso-ci-source-code]: https://github.com/epam/parso/blob/master/.github/workflows/parso-ci.yml
 [parso-ci-execution]: https://github.com/epam/parso/actions?query=workflow%3A%22Parso+CI%22
